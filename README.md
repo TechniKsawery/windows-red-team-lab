@@ -102,7 +102,7 @@ john --format=NT hashes.txt
 
 # Wyświetlenie wyników
 john --show --format=NT hashes.txt
-# Wynik: 6 password hashes cracked, 0 left
+# Wynik: 3 password hashes cracked, 0 left
 ```
 
 **Kluczowe odkrycie:** Hash `31d6cfe0d16ae931b73c59d7e0c089c0` to **znany hash pustego hasła NTLM**. John the Ripper "złamał" go natychmiast bo to dobrze znana wartość — konto po prostu nie ma ustawionego hasła lokalnego.
@@ -289,7 +289,7 @@ john --format=NT hashes.txt
 
 # Display results
 john --show --format=NT hashes.txt
-# Result: 6 password hashes cracked, 0 left
+# Result: 3 password hashes cracked, 0 left
 ```
 
 **Key finding:** Hash `31d6cfe0d16ae931b73c59d7e0c089c0` is the **well-known empty NTLM password hash**. John the Ripper "cracked" it instantly because it's a widely known value — the account simply has no local password set.
